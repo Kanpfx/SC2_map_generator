@@ -138,7 +138,8 @@ def noise_to_minimap(noise_array):
         if active_template.shape[0] != active_template.shape[1] or active_template.shape[0] % 2 == 0:
             raise ValueError("template must be an odd square matrix")
         if is_special:
-            margin = template_radius + 2
+            # Keep spawn platforms away from the template map's playable/camera edge.
+            margin = template_radius + 6
             cy = np.clip(cy, margin, height - margin - 1)
             cx = np.clip(cx, margin, width - margin - 1)
         r = template_radius
