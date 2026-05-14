@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 from typing import List, Optional
 
-from .analyzer import analyze_map
+from analyzer.analyzer import analyze_map
 
 
 def main(argv: Optional[List[str]] = None) -> int:

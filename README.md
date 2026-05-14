@@ -41,24 +41,21 @@
 
 ## 调用方法
 
-推荐在 `sc2_map` conda 环境下运行：
+工作目录为本项目根文件夹。推荐在 `sc2_map` conda 环境下运行：
+
+```powershell
+conda run -n sc2_map python main.py --generate
+```
+
+```powershell
+conda run -n sc2_map python main.py --analyze <地图路径>
+```
+
+也可用 `-m` 方式从上级目录运行：
 
 ```powershell
 conda run -n sc2_map python -m SC2_map_generator.main --generate
-```
-
-```powershell
-conda run -n sc2_map python -m SC2_map_generator.main --analyze maps/Ladder/Melee/Empty128.SC2Map
-```
-
-也可直接运行脚本：
-
-```powershell
-conda run -n sc2_map python -B SC2_map_generator\main.py --generate
-```
-
-```powershell
-conda run -n sc2_map python -B SC2_map_generator\main.py --analyze maps/Ladder/Melee/Empty128.SC2Map
+conda run -n sc2_map python -m SC2_map_generator.main --analyze <地图路径>
 ```
 
 ## 关键约定

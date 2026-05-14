@@ -10,7 +10,7 @@ import xml.etree.ElementTree as ET
 from collections import deque
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
-from .mpq import MPQArchive
+from analyzer.mpq import MPQArchive
 
 
 Grid = List[List[int]]

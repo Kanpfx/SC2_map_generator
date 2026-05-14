@@ -7,7 +7,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Optional
 
-from .mpq import MPQArchive
+from analyzer.mpq import MPQArchive
 
 
 def extract_map(map_path: Path, out_dir: Path) -> int:

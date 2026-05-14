@@ -4,16 +4,15 @@ from datetime import datetime
 from pathlib import Path
 from typing import Dict
 
-from .minimap_generator import generate_perlin_image
-from .object_apply import add_resource_objects_in_place
-from .sc2map_pack import pack_sc2map, unpack_sc2map
-from .terrain.cliff_apply import apply_half_grid_in_place
-from .terrain.ramp_apply import add_basic_connectivity_ramps_in_place
+from minimap_generator import generate_perlin_image
+from object_apply import add_resource_objects_in_place
+from sc2map_pack import pack_sc2map, unpack_sc2map
+from terrain.cliff_apply import apply_half_grid_in_place
+from terrain.ramp_apply import add_basic_connectivity_ramps_in_place
 
 
 PACKAGE_DIR = Path(__file__).resolve().parent
-PROJECT_ROOT = PACKAGE_DIR.parent
-BASEMAP_JSON = PROJECT_ROOT / "basemap.json"
+BASEMAP_JSON = PACKAGE_DIR / "basemap.json"
 TEMPLATE_SC2MAP = PACKAGE_DIR / "terrain" / "template.SC2Map"
 OUTPUT_DIR = PACKAGE_DIR / "output"
 

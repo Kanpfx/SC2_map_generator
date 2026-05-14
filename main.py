@@ -5,13 +5,8 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-if __package__ in (None, ""):
-    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-    from SC2_map_generator.analyzer.analyzer import analyze_map
-    from SC2_map_generator.pipeline import generate_map
-else:
-    from .analyzer.analyzer import analyze_map
-    from .pipeline import generate_map
+from analyzer.analyzer import analyze_map
+from pipeline import generate_map
 
 
 PACKAGE_DIR = Path(__file__).resolve().parent

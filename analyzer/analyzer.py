@@ -10,8 +10,8 @@ import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from .mpq import MPQArchive
-from .parsers import (
+from analyzer.mpq import MPQArchive
+from analyzer.parsers import (
     bytes_to_grid,
     cell_attribute_to_grid,
     cluster_resources,
@@ -22,7 +22,7 @@ from .parsers import (
     parse_key_values,
     read_first_text,
 )
-from .render import convert_minimap, draw_access_buildability_map, draw_cliff_map, draw_heightmap, draw_info_map, draw_overview
+from analyzer.render import convert_minimap, draw_access_buildability_map, draw_cliff_map, draw_heightmap, draw_info_map, draw_overview
 
 Grid = List[List[int]]
 

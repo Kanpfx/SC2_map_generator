@@ -6,7 +6,7 @@ from pathlib import Path
 from random import Random
 from typing import Dict, List, Optional, Set, Tuple
 
-from .terrain_binary import (
+from terrain.terrain_binary import (
     CLIF_UNIT,
     SYNC_HEIGHT_UNIT,
     height_for_level,

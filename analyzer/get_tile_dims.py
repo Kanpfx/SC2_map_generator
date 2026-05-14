@@ -13,8 +13,8 @@ import sys
 from pathlib import Path
 from typing import Optional
 
-from .mpq import MPQArchive
-from .parsers import parse_mapinfo_dimensions, bytes_to_grid
+from analyzer.mpq import MPQArchive
+from analyzer.parsers import parse_mapinfo_dimensions, bytes_to_grid
 
 
 def probe_map(path: Path) -> Optional[tuple[int, int]]:

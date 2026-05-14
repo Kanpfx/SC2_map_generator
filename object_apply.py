@@ -6,7 +6,7 @@ from pathlib import Path
 from random import Random
 from typing import Dict, List, Sequence, Set, Tuple
 
-from .terrain.ramp_apply import _level_components, _read_clif_levels
+from terrain.ramp_apply import _level_components, _read_clif_levels
 
 
 Cell = Tuple[int, int]
