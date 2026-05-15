@@ -25,8 +25,8 @@
 
 ## 创建流程（--generate）
 
-1. 从 `terrain/template.SC2Map` 解包地图。
-2. 生成 72x72 half-grid cliff JSON（核心 64x64 噪声，外圈填充 1 级地面）。
+1. 从 `terrain/template68.SC2Map` 解包地图。
+2. 生成 44x44 half-grid cliff JSON（Poisson 圆盘中心对称采样，核心 32x32 区域，外圈填充 1 级地面）。
 3. 写入 `t3SyncCliffLevel`、`t3HeightMap`、`t3SyncHeightMap`、`t3CellFlags`、`t3Terrain.xml`。
 4. 自动添加基础连通坡道（3->2 与 2->1）。
 5. 自动放置出生点、矿和气矿。

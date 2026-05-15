@@ -4,7 +4,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Dict
 
-from minimap_generator import generate_perlin_image
+from minimap_generator import generate_poisson_image
 from object_apply import add_resource_objects_in_place
 from sc2map_pack import pack_sc2map, unpack_sc2map
 from terrain.cliff_apply import apply_half_grid_in_place
@@ -14,6 +14,7 @@ from terrain.ramp_apply import add_basic_connectivity_ramps_in_place
 PACKAGE_DIR = Path(__file__).resolve().parent
 BASEMAP_JSON = PACKAGE_DIR / "basemap.json"
 TEMPLATE_SC2MAP = PACKAGE_DIR / "terrain" / "template.SC2Map"
+TEMPLATE68_SC2MAP = PACKAGE_DIR / "terrain" / "template68.SC2Map"
 OUTPUT_DIR = PACKAGE_DIR / "output"
 
 
@@ -48,28 +49,25 @@ def patch_cliff_map(map_path: str | Path, output_dir: str | Path = OUTPUT_DIR) -
 def generate_map(output_dir: str | Path = OUTPUT_DIR) -> Dict[str, object]:
     """Generate a fresh map from the template map and the procedural half-grid JSON."""
     output_dir = Path(output_dir).resolve()
-    if not TEMPLATE_SC2MAP.is_file():
-        raise FileNotFoundError(f"template map not found: {TEMPLATE_SC2MAP}")
+    if not TEMPLATE68_SC2MAP.is_file():
+        raise FileNotFoundError(f"template map not found: {TEMPLATE68_SC2MAP}")
 
     output_dir.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     session_dir = _unique_path(output_dir / f"work_{stamp}")
     session_dir.mkdir(parents=True, exist_ok=False)
     cliff_json_path = Path(
-        generate_perlin_image(
-            size=72,
-            base_size=64,
-            scale=4,
-            octaves=2,
-            persistence=0.3,
-            lacunarity=2.0,
+        generate_poisson_image(
+            area_size=32,
+            output_size=44,
+            min_distance=10,
             output_dir=session_dir,
         )
     ).resolve()
     unpack_dir = session_dir / "unpacked"
     output_map = _unique_path(output_dir / f"map_{stamp}.SC2Map")
 
-    unpack_sc2map(TEMPLATE_SC2MAP, unpack_dir)
+    unpack_sc2map(TEMPLATE68_SC2MAP, unpack_dir)
     # Apply terrain first, then connect platforms, then place starts/resources on the final footprint.
     summary = apply_half_grid_in_place(unpack_dir, cliff_json_path, verbose=True)
     ramp_summary = add_basic_connectivity_ramps_in_place(unpack_dir, verbose=True)
@@ -80,7 +78,7 @@ def generate_map(output_dir: str | Path = OUTPUT_DIR) -> Dict[str, object]:
 
     summary.update(
         {
-            "template_map": str(TEMPLATE_SC2MAP),
+            "template_map": str(TEMPLATE68_SC2MAP),
             "generated_json": cliff_json_path.name,
             "work_dir": str(unpack_dir),
             "output_map": str(output_map),

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TriggerData>
+    <Root>
+        <Item Type="Trigger" Id="A284E01F"/>
+    </Root>
+    <Element Type="Trigger" Id="A284E01F">
+        <Event Type="FunctionCall" Id="A362D545"/>
+        <Action Type="FunctionCall" Id="B928FD51"/>
+        <Action Type="FunctionCall" Id="E9A965B9"/>
+        <Action Type="FunctionCall" Id="7E27D86E"/>
+        <Action Type="FunctionCall" Id="D4D394C3"/>
+    </Element>
+    <Element Type="FunctionCall" Id="A362D545">
+        <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000120"/>
+    </Element>
+    <Element Type="FunctionCall" Id="B928FD51">
+        <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000143"/>
+    </Element>
+    <Element Type="FunctionCall" Id="E9A965B9">
+        <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000145"/>
+    </Element>
+    <Element Type="FunctionCall" Id="7E27D86E">
+        <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000150"/>
+    </Element>
+    <Element Type="FunctionCall" Id="D4D394C3">
+        <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000148"/>
+    </Element>
+</TriggerData>
