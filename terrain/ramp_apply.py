@@ -53,7 +53,7 @@ def add_one_3_to_2_ramp_in_place(map_dir: str | Path, verbose: bool = False) -> 
 
 
 def add_basic_connectivity_ramps_in_place(map_dir: str | Path, verbose: bool = False) -> Dict[str, object]:
-    """Add a 3-2 ramp plus 1-2 small symmetric 2-1 ramps per level-2 area."""
+    """Add small symmetric ramps, with extra exits for main-base platforms."""
     map_dir = Path(map_dir)
     cliff_levels = _read_clif_levels(map_dir / "t3SyncCliffLevel")
     map_h = len(cliff_levels)
@@ -61,35 +61,39 @@ def add_basic_connectivity_ramps_in_place(map_dir: str | Path, verbose: bool = F
     rng = Random(map_w * 1009 + map_h * 9173 + sum(sum(row) for row in cliff_levels))
     ramps: List[Dict[str, int]] = []
 
-    # The first pass locks in the main 3->2 connection before smaller 2->1 ramps are added.
-    ramp_32 = _find_ramp_candidate(cliff_levels, high=3, low=2)
-    if ramp_32 is not None:
-        _append_symmetric_ramp_pair(ramps, ramp_32, map_w, map_h)
+    high_ramp_centers: Set[Cell] = set()
+    for component in _level_components(cliff_levels, 3):
+        if _component_has_ramp_count(component, high_ramp_centers) >= 2:
+            continue
+        candidates = _find_component_ramp_candidates(cliff_levels, component, high=3, low=2)
+        candidates = _rank_ramp_candidates_toward_center(candidates, component, map_w, map_h, rng)
+        _append_center_biased_ramps(
+            ramps,
+            candidates,
+            cliff_levels,
+            map_w,
+            map_h,
+            high_ramp_centers,
+            target_count=2,
+            near_distance=3,
+        )
 
-    used_centers: Set[Cell] = {(r["cx"], r["cy"]) for r in ramps}
     low_ramp_centers: Set[Cell] = set()
     for component in _level_components(cliff_levels, 2):
-        if _component_has_existing_ramp(component, low_ramp_centers):
+        if _component_has_ramp_count(component, low_ramp_centers) >= 2:
             continue
-        # Each level-2 plateau gets at most one mirrored low-ramp pair, and only if the local cliff levels still match.
-        candidates = _find_component_low_ramp_candidates(cliff_levels, component, high=2, low=1)
+        candidates = _find_component_ramp_candidates(cliff_levels, component, high=2, low=1)
         if not candidates:
             continue
         candidates = _rank_ramp_candidates_toward_center(candidates, component, map_w, map_h, rng)
-        for candidate in candidates:
-            center = (candidate["cx"], candidate["cy"])
-            mirror = _mirror_ramp(candidate, map_w, map_h)
-            mirror_center = (mirror["cx"], mirror["cy"])
-            if _near_existing_ramp(center, low_ramp_centers) or _near_existing_ramp(mirror_center, low_ramp_centers):
-                continue
-            if not _ramp_still_matches_levels(cliff_levels, candidate):
-                continue
-            _append_symmetric_ramp_pair(ramps, candidate, map_w, map_h)
-            used_centers.add(center)
-            used_centers.add(mirror_center)
-            low_ramp_centers.add(center)
-            low_ramp_centers.add(mirror_center)
-            break
+        _append_center_angle_pair_ramps(
+            ramps,
+            candidates,
+            cliff_levels,
+            map_w,
+            map_h,
+            low_ramp_centers,
+        )
 
     if not ramps:
         return {"ramp_added": False, "reason": "no suitable ramp candidates found"}
@@ -132,6 +136,97 @@ def _append_symmetric_ramp_pair(ramps: List[Dict[str, int]], ramp: Dict[str, int
             seen.add(key)
 
 
+def _append_center_biased_ramps(
+    ramps: List[Dict[str, int]],
+    candidates: List[Dict[str, int]],
+    levels: List[List[int]],
+    width: int,
+    height: int,
+    used_centers: Set[Cell],
+    target_count: int,
+    near_distance: int,
+) -> None:
+    picked_dirs: Set[int] = set()
+    for candidate in candidates:
+        if len(picked_dirs) >= target_count:
+            return
+        center = (candidate["cx"], candidate["cy"])
+        mirror = _mirror_ramp(candidate, width, height)
+        mirror_center = (mirror["cx"], mirror["cy"])
+        if candidate["dir"] in picked_dirs:
+            continue
+        if _near_existing_ramp(center, used_centers, distance=near_distance):
+            continue
+        if _near_existing_ramp(mirror_center, used_centers, distance=near_distance):
+            continue
+        if not _ramp_still_matches_levels(levels, candidate):
+            continue
+        _append_symmetric_ramp_pair(ramps, candidate, width, height)
+        used_centers.add(center)
+        used_centers.add(mirror_center)
+        picked_dirs.add(candidate["dir"])
+
+
+def _append_center_angle_pair_ramps(
+    ramps: List[Dict[str, int]],
+    candidates: List[Dict[str, int]],
+    levels: List[List[int]],
+    width: int,
+    height: int,
+    used_centers: Set[Cell],
+) -> None:
+    picked_dirs: Set[int] = set()
+    first = _append_first_available_ramp(ramps, candidates, levels, width, height, used_centers, picked_dirs, near_distance=3)
+    if first is not None:
+        perpendicular = [ramp for ramp in candidates if _directions_are_perpendicular(first["dir"], ramp["dir"])]
+        _append_first_available_ramp(
+            ramps,
+            perpendicular,
+            levels,
+            width,
+            height,
+            used_centers,
+            picked_dirs,
+            near_distance=3,
+        )
+
+
+def _append_first_available_ramp(
+    ramps: List[Dict[str, int]],
+    candidates: List[Dict[str, int]],
+    levels: List[List[int]],
+    width: int,
+    height: int,
+    used_centers: Set[Cell],
+    picked_dirs: Set[int],
+    near_distance: int,
+) -> Optional[Dict[str, int]]:
+    for candidate in candidates:
+        center = (candidate["cx"], candidate["cy"])
+        mirror = _mirror_ramp(candidate, width, height)
+        mirror_center = (mirror["cx"], mirror["cy"])
+        if candidate["dir"] in picked_dirs:
+            continue
+        if _near_existing_ramp(center, used_centers, distance=near_distance):
+            continue
+        if _near_existing_ramp(mirror_center, used_centers, distance=near_distance):
+            continue
+        if not _ramp_still_matches_levels(levels, candidate):
+            continue
+        _append_symmetric_ramp_pair(ramps, candidate, width, height)
+        used_centers.add(center)
+        used_centers.add(mirror_center)
+        picked_dirs.add(candidate["dir"])
+        return candidate
+    return None
+
+
+def _directions_are_perpendicular(a: int, b: int) -> bool:
+    ax, ay = _ramp_low_side_vector(a)
+    bx, by = _ramp_low_side_vector(b)
+    return ax * bx + ay * by == 0
+
+
 def _mirror_ramp(ramp: Dict[str, int], width: int, height: int) -> Dict[str, int]:
     opposite_dir = {0: 1, 1: 0, 2: 3, 3: 2}
     # CLIF tiles are written from half-grid cells at (2*x-1, 2*y-1), so the
@@ -154,6 +249,14 @@ def _component_has_existing_ramp(component: Set[Cell], used_centers: Set[Cell], 
         if any(abs(center[0] - x) <= distance and abs(center[1] - y) <= distance for x, y in component):
             return True
     return False
+
+
+def _component_has_ramp_count(component: Set[Cell], used_centers: Set[Cell], distance: int = 8) -> int:
+    return sum(
+        1
+        for center in used_centers
+        if any(abs(center[0] - x) <= distance and abs(center[1] - y) <= distance for x, y in component)
+    )
 
 
 def _rank_ramp_candidates_toward_center(
@@ -199,8 +302,8 @@ def _ramp_still_matches_levels(levels: List[List[int]], ramp: Dict[str, int]) ->
     if ramp["dir"] == 3:
         return _rect_is(levels, cx + 2, cy - 2, 4, 5, high) and _rect_is(levels, cx - 3, cy - 2, 5, 5, low)
     if ramp["dir"] == 1:
-        return _rect_is(levels, cx - 2, cy - 3, 5, 4, low) and _rect_is(levels, cx - 2, cy + 1, 5, 5, high)
-    return _rect_is(levels, cx - 2, cy, 5, 4, low) and _rect_is(levels, cx - 2, cy - 5, 5, 5, high)
+        return _rect_is(levels, cx - 2, cy - 2, 5, 4, low) and _rect_is(levels, cx - 2, cy + 2, 5, 5, high)
+    return _rect_is(levels, cx - 2, cy - 1, 5, 4, low) and _rect_is(levels, cx - 2, cy - 6, 5, 5, high)
 
 
 def _read_clif_levels(path: Path) -> List[List[int]]:
@@ -235,7 +338,7 @@ def _find_ramp_candidate(levels: List[List[int]], high: int, low: int) -> Option
                 continue
             if not _rect_is(levels, x - 2, y, 5, 5, high):
                 continue
-            return {"dir": 1, "cx": x, "cy": y - 1, "hi": high, "lo": low}
+            return {"dir": 1, "cx": x, "cy": y - 2, "hi": high, "lo": low}
 
     return None
 
@@ -269,6 +372,15 @@ def _find_component_low_ramp_candidates(
     high: int,
     low: int,
 ) -> List[Dict[str, int]]:
+    return _find_component_ramp_candidates(levels, component, high, low)
+
+
+def _find_component_ramp_candidates(
+    levels: List[List[int]],
+    component: Set[Cell],
+    high: int,
+    low: int,
+) -> List[Dict[str, int]]:
     if len(component) < 20:
         return []
     xs = [x for x, _ in component]
@@ -285,7 +397,7 @@ def _find_component_low_ramp_candidates(
                 continue
             if not _rect_is(levels, x - 2, y - 4, 5, 4, low):
                 continue
-            out.append({"dir": 1, "cx": x, "cy": y - 1, "hi": high, "lo": low})
+            out.append({"dir": 1, "cx": x, "cy": y - 2, "hi": high, "lo": low})
 
     # Known-good editor shape: high plateau on the left, low plateau on the right.
     for y in range(3, len(levels) - 4):
@@ -297,9 +409,29 @@ def _find_component_low_ramp_candidates(
                 continue
             out.append({"dir": 2, "cx": x + 1, "cy": y, "hi": high, "lo": low})
 
-    unique: Dict[Cell, Dict[str, int]] = {}
+    # Known-good editor shape: high plateau above, low plateau below.
+    for y in range(3, len(levels) - 5):
+        for x in range(3, len(levels[0]) - 4):
+            high_rect = {(xx, yy) for yy in range(y - 4, y + 1) for xx in range(x - 2, x + 3)}
+            if not high_rect <= component:
+                continue
+            if not _rect_is(levels, x - 2, y + 1, 5, 4, low):
+                continue
+            out.append({"dir": 0, "cx": x, "cy": y + 2, "hi": high, "lo": low})
+
+    # Known-good editor shape: high plateau on the right, low plateau on the left.
+    for y in range(3, len(levels) - 4):
+        for x in range(3, len(levels[0]) - 5):
+            high_rect = {(xx, yy) for yy in range(y - 2, y + 3) for xx in range(x + 1, x + 5)}
+            if not high_rect <= component:
+                continue
+            if not _rect_is(levels, x - 4, y - 2, 5, 5, low):
+                continue
+            out.append({"dir": 3, "cx": x - 1, "cy": y, "hi": high, "lo": low})
+
+    unique: Dict[Tuple[int, int, int], Dict[str, int]] = {}
     for ramp in out:
-        unique[(ramp["cx"], ramp["cy"])] = ramp
+        unique[(ramp["cx"], ramp["cy"], ramp["dir"])] = ramp
     return sorted(
         unique.values(),
         key=lambda r: (

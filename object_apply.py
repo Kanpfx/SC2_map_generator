@@ -48,6 +48,8 @@ def add_resource_objects_in_place(map_dir: str | Path, verbose: bool = False) ->
     for component in medium_plateaus:
         if len(component) < 80:
             continue
+        if _component_touches_level(cliff_levels, component, 3):
+            continue
         # Resource clusters are only placed on wide, flat level-2 plateaus.
         center = _component_center_cell(component, cliff_levels, used_cells, min_edge_distance=2)
         if center is None:
@@ -103,6 +105,16 @@ def _append_resource_cluster(
             for dx in (-1, 0, 1):
                 occupied.add((cell[0] + dx, cell[1] + dy))
     return next_id
+
+
+def _component_touches_level(levels: Sequence[Sequence[int]], component: Set[Cell], target: int) -> bool:
+    height = len(levels)
+    width = len(levels[0]) if height else 0
+    for x, y in component:
+        for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+            if 0 <= nx < width and 0 <= ny < height and levels[ny][nx] == target:
+                return True
+    return False
 
 
 def _component_center_cell(
