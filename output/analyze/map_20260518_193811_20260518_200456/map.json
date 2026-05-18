@@ -1,8 +1,8 @@
 {
   "file": {
-    "path": "E:\\Documents\\SC2\\SC2_map_generator\\output\\generate\\map_20260515_234131.SC2Map",
-    "size_bytes": 15204,
-    "hash_sha256": "c8b5797b2583fb29bb4c6a237d16d016ce6036f5ca2aef071558d995d67dadbd",
+    "path": "E:\\Documents\\SC2\\SC2_map_generator\\output\\generate\\map_20260518_193811.SC2Map",
+    "size_bytes": 14619,
+    "hash_sha256": "8ba0c42276cf0955ed259dce19edb9a423d9de9b4ff72b91de62df9f32302a78",
     "archive_type": "MPQ/SC2Map"
   },
   "metadata": {
@@ -44,7 +44,7 @@
       "main_component_area_ratio": 1.0
     },
     "buildable": {
-      "buildable_area_ratio": 0.798
+      "buildable_area_ratio": 0.8316
     }
   },
   "resources": {
@@ -126,7 +126,7 @@
         "source": "Objects",
         "object_type": "ObjectUnit",
         "x": 77.5,
-        "y": 70.5,
+        "y": 71.5,
         "z": 0.0
       },
       {
@@ -165,7 +165,7 @@
         "id": "MineralField",
         "source": "Objects",
         "object_type": "ObjectUnit",
-        "x": 71.5,
+        "x": 70.5,
         "y": 76.5,
         "z": 0.0
       },
@@ -173,120 +173,16 @@
         "id": "MineralField",
         "source": "Objects",
         "object_type": "ObjectUnit",
-        "x": 69.5,
-        "y": 77.5,
+        "x": 68.5,
+        "y": 76.5,
         "z": 0.0
       },
       {
         "id": "MineralField",
         "source": "Objects",
         "object_type": "ObjectUnit",
-        "x": 38.5,
-        "y": 15.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 40.5,
-        "y": 12.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 42.5,
-        "y": 12.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 44.5,
-        "y": 12.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 46.5,
-        "y": 13.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 48.5,
-        "y": 14.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 46.5,
-        "y": 15.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 49.5,
-        "y": 16.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 63.5,
-        "y": 17.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 65.5,
-        "y": 16.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 67.5,
-        "y": 16.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 69.5,
-        "y": 16.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 69.5,
-        "y": 18.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 71.5,
-        "y": 19.5,
+        "x": 68.5,
+        "y": 9.5,
         "z": 0.0
       },
       {
@@ -294,79 +190,7 @@
         "source": "Objects",
         "object_type": "ObjectUnit",
         "x": 70.5,
-        "y": 22.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 70.5,
-        "y": 24.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 29.5,
-        "y": 40.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 28.5,
-        "y": 38.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 28.5,
-        "y": 36.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 28.5,
-        "y": 34.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 30.5,
-        "y": 33.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 32.5,
-        "y": 32.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 34.5,
-        "y": 32.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 36.5,
-        "y": 32.5,
+        "y": 8.5,
         "z": 0.0
       },
       {
@@ -374,7 +198,7 @@
         "source": "Objects",
         "object_type": "ObjectUnit",
         "x": 72.5,
-        "y": 36.5,
+        "y": 8.5,
         "z": 0.0
       },
       {
@@ -382,7 +206,7 @@
         "source": "Objects",
         "object_type": "ObjectUnit",
         "x": 74.5,
-        "y": 36.5,
+        "y": 8.5,
         "z": 0.0
       },
       {
@@ -390,7 +214,7 @@
         "source": "Objects",
         "object_type": "ObjectUnit",
         "x": 75.5,
-        "y": 38.5,
+        "y": 10.5,
         "z": 0.0
       },
       {
@@ -398,7 +222,7 @@
         "source": "Objects",
         "object_type": "ObjectUnit",
         "x": 77.5,
-        "y": 40.5,
+        "y": 11.5,
         "z": 0.0
       },
       {
@@ -406,279 +230,15 @@
         "source": "Objects",
         "object_type": "ObjectUnit",
         "x": 76.5,
-        "y": 42.5,
+        "y": 13.5,
         "z": 0.0
       },
       {
         "id": "MineralField",
         "source": "Objects",
         "object_type": "ObjectUnit",
-        "x": 76.5,
-        "y": 44.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 74.5,
-        "y": 45.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 73.5,
-        "y": 47.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 11.5,
-        "y": 48.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 9.5,
-        "y": 47.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 8.5,
-        "y": 45.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 8.5,
-        "y": 43.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 8.5,
-        "y": 41.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 10.5,
-        "y": 38.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 12.5,
-        "y": 38.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 14.5,
-        "y": 38.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 54.5,
-        "y": 43.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 56.5,
-        "y": 44.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 56.5,
-        "y": 46.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 57.5,
-        "y": 49.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 55.5,
-        "y": 50.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 55.5,
-        "y": 52.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 53.5,
-        "y": 52.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 50.5,
-        "y": 53.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 21.5,
-        "y": 68.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 19.5,
-        "y": 69.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 17.5,
-        "y": 68.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 15.5,
-        "y": 67.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 15.5,
-        "y": 65.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 14.5,
-        "y": 63.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 14.5,
-        "y": 61.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 16.5,
-        "y": 58.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 45.5,
-        "y": 69.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 45.5,
-        "y": 71.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 43.5,
-        "y": 72.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 41.5,
-        "y": 73.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 39.5,
-        "y": 72.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 37.5,
-        "y": 71.5,
-        "z": 0.0
-      },
-      {
-        "id": "MineralField",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 37.5,
-        "y": 69.5,
+        "x": 77.5,
+        "y": 15.5,
         "z": 0.0
       },
       {
@@ -686,7 +246,319 @@
         "source": "Objects",
         "object_type": "ObjectUnit",
         "x": 36.5,
-        "y": 67.5,
+        "y": 24.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 36.5,
+        "y": 22.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 38.5,
+        "y": 21.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 40.5,
+        "y": 20.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 42.5,
+        "y": 20.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 44.5,
+        "y": 20.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 45.5,
+        "y": 22.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 47.5,
+        "y": 23.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 63.5,
+        "y": 30.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 66.5,
+        "y": 30.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 67.5,
+        "y": 32.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 69.5,
+        "y": 33.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 68.5,
+        "y": 35.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 69.5,
+        "y": 37.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 67.5,
+        "y": 37.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 67.5,
+        "y": 39.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 20.5,
+        "y": 54.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 18.5,
+        "y": 54.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 17.5,
+        "y": 52.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 16.5,
+        "y": 50.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 16.5,
+        "y": 48.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 16.5,
+        "y": 46.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 18.5,
+        "y": 45.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 20.5,
+        "y": 44.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 48.5,
+        "y": 61.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 47.5,
+        "y": 63.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 45.5,
+        "y": 64.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 43.5,
+        "y": 65.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 41.5,
+        "y": 64.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 39.5,
+        "y": 63.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 39.5,
+        "y": 61.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 38.5,
+        "y": 59.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 15.5,
+        "y": 76.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 13.5,
+        "y": 77.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 11.5,
+        "y": 76.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 9.5,
+        "y": 75.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 9.5,
+        "y": 73.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 8.5,
+        "y": 71.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 8.5,
+        "y": 69.5,
+        "z": 0.0
+      },
+      {
+        "id": "MineralField",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 10.5,
+        "y": 66.5,
         "z": 0.0
       }
     ],
@@ -727,48 +599,8 @@
         "id": "VespeneGeyser",
         "source": "Objects",
         "object_type": "ObjectUnit",
-        "x": 40.5,
-        "y": 14.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 47.5,
-        "y": 17.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 61.5,
-        "y": 18.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 69.5,
-        "y": 20.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 30.5,
-        "y": 43.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 35.5,
-        "y": 34.5,
+        "x": 73.5,
+        "y": 10.5,
         "z": 0.0
       },
       {
@@ -776,14 +608,54 @@
         "source": "Objects",
         "object_type": "ObjectUnit",
         "x": 77.5,
-        "y": 38.5,
+        "y": 17.5,
         "z": 0.0
       },
       {
         "id": "VespeneGeyser",
         "source": "Objects",
         "object_type": "ObjectUnit",
-        "x": 75.5,
+        "x": 38.5,
+        "y": 23.5,
+        "z": 0.0
+      },
+      {
+        "id": "VespeneGeyser",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 43.5,
+        "y": 22.5,
+        "z": 0.0
+      },
+      {
+        "id": "VespeneGeyser",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 60.5,
+        "y": 30.5,
+        "z": 0.0
+      },
+      {
+        "id": "VespeneGeyser",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 69.5,
+        "y": 39.5,
+        "z": 0.0
+      },
+      {
+        "id": "VespeneGeyser",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 19.5,
+        "y": 52.5,
+        "z": 0.0
+      },
+      {
+        "id": "VespeneGeyser",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 18.5,
         "y": 47.5,
         "z": 0.0
       },
@@ -791,8 +663,24 @@
         "id": "VespeneGeyser",
         "source": "Objects",
         "object_type": "ObjectUnit",
-        "x": 11.5,
-        "y": 46.5,
+        "x": 47.5,
+        "y": 65.5,
+        "z": 0.0
+      },
+      {
+        "id": "VespeneGeyser",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 41.5,
+        "y": 62.5,
+        "z": 0.0
+      },
+      {
+        "id": "VespeneGeyser",
+        "source": "Objects",
+        "object_type": "ObjectUnit",
+        "x": 17.5,
+        "y": 77.5,
         "z": 0.0
       },
       {
@@ -800,55 +688,7 @@
         "source": "Objects",
         "object_type": "ObjectUnit",
         "x": 10.5,
-        "y": 40.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 54.5,
-        "y": 45.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 57.5,
-        "y": 51.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 23.5,
         "y": 69.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 16.5,
-        "y": 61.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 45.5,
-        "y": 73.5,
-        "z": 0.0
-      },
-      {
-        "id": "VespeneGeyser",
-        "source": "Objects",
-        "object_type": "ObjectUnit",
-        "x": 39.5,
-        "y": 70.5,
         "z": 0.0
       }
     ],
@@ -884,7 +724,7 @@
       {
         "id": 2,
         "center": {
-          "x": 74.38,
+          "x": 74.12,
           "y": 74.5
         },
         "minerals": 8,
@@ -893,8 +733,8 @@
       {
         "id": 3,
         "center": {
-          "x": 44.62,
-          "y": 14.12
+          "x": 74.12,
+          "y": 10.75
         },
         "minerals": 8,
         "geysers": 2
@@ -902,8 +742,8 @@
       {
         "id": 4,
         "center": {
-          "x": 68.5,
-          "y": 19.0
+          "x": 41.5,
+          "y": 22.0
         },
         "minerals": 8,
         "geysers": 2
@@ -911,8 +751,8 @@
       {
         "id": 5,
         "center": {
-          "x": 31.12,
-          "y": 35.12
+          "x": 67.5,
+          "y": 34.62
         },
         "minerals": 8,
         "geysers": 2
@@ -920,8 +760,8 @@
       {
         "id": 6,
         "center": {
-          "x": 75.12,
-          "y": 41.5
+          "x": 18.12,
+          "y": 49.62
         },
         "minerals": 8,
         "geysers": 2
@@ -929,26 +769,17 @@
       {
         "id": 7,
         "center": {
-          "x": 13.69,
-          "y": 54.06
-        },
-        "minerals": 16,
-        "geysers": 4
-      },
-      {
-        "id": 8,
-        "center": {
-          "x": 55.0,
-          "y": 49.12
+          "x": 43.0,
+          "y": 63.0
         },
         "minerals": 8,
         "geysers": 2
       },
       {
-        "id": 9,
+        "id": 8,
         "center": {
-          "x": 40.88,
-          "y": 71.0
+          "x": 10.88,
+          "y": 73.38
         },
         "minerals": 8,
         "geysers": 2
@@ -1066,7 +897,7 @@
       "source": "Objects",
       "object_type": "ObjectUnit",
       "x": 77.5,
-      "y": 70.5,
+      "y": 71.5,
       "z": 0.0
     },
     {
@@ -1105,7 +936,7 @@
       "id": "MineralField",
       "source": "Objects",
       "object_type": "ObjectUnit",
-      "x": 71.5,
+      "x": 70.5,
       "y": 76.5,
       "z": 0.0
     },
@@ -1113,8 +944,8 @@
       "id": "MineralField",
       "source": "Objects",
       "object_type": "ObjectUnit",
-      "x": 69.5,
-      "y": 77.5,
+      "x": 68.5,
+      "y": 76.5,
       "z": 0.0
     },
     {
@@ -1137,128 +968,8 @@
       "id": "MineralField",
       "source": "Objects",
       "object_type": "ObjectUnit",
-      "x": 38.5,
-      "y": 15.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 40.5,
-      "y": 12.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 42.5,
-      "y": 12.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 44.5,
-      "y": 12.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 46.5,
-      "y": 13.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 48.5,
-      "y": 14.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 46.5,
-      "y": 15.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 49.5,
-      "y": 16.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 40.5,
-      "y": 14.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 47.5,
-      "y": 17.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 63.5,
-      "y": 17.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 65.5,
-      "y": 16.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 67.5,
-      "y": 16.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 69.5,
-      "y": 16.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 69.5,
-      "y": 18.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 71.5,
-      "y": 19.5,
+      "x": 68.5,
+      "y": 9.5,
       "z": 0.0
     },
     {
@@ -1266,111 +977,7 @@
       "source": "Objects",
       "object_type": "ObjectUnit",
       "x": 70.5,
-      "y": 22.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 70.5,
-      "y": 24.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 61.5,
-      "y": 18.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 69.5,
-      "y": 20.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 29.5,
-      "y": 40.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 28.5,
-      "y": 38.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 28.5,
-      "y": 36.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 28.5,
-      "y": 34.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 30.5,
-      "y": 33.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 32.5,
-      "y": 32.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 34.5,
-      "y": 32.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 36.5,
-      "y": 32.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 30.5,
-      "y": 43.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 35.5,
-      "y": 34.5,
+      "y": 8.5,
       "z": 0.0
     },
     {
@@ -1378,7 +985,7 @@
       "source": "Objects",
       "object_type": "ObjectUnit",
       "x": 72.5,
-      "y": 36.5,
+      "y": 8.5,
       "z": 0.0
     },
     {
@@ -1386,7 +993,7 @@
       "source": "Objects",
       "object_type": "ObjectUnit",
       "x": 74.5,
-      "y": 36.5,
+      "y": 8.5,
       "z": 0.0
     },
     {
@@ -1394,7 +1001,7 @@
       "source": "Objects",
       "object_type": "ObjectUnit",
       "x": 75.5,
-      "y": 38.5,
+      "y": 10.5,
       "z": 0.0
     },
     {
@@ -1402,7 +1009,7 @@
       "source": "Objects",
       "object_type": "ObjectUnit",
       "x": 77.5,
-      "y": 40.5,
+      "y": 11.5,
       "z": 0.0
     },
     {
@@ -1410,31 +1017,23 @@
       "source": "Objects",
       "object_type": "ObjectUnit",
       "x": 76.5,
-      "y": 42.5,
+      "y": 13.5,
       "z": 0.0
     },
     {
       "id": "MineralField",
       "source": "Objects",
       "object_type": "ObjectUnit",
-      "x": 76.5,
-      "y": 44.5,
+      "x": 77.5,
+      "y": 15.5,
       "z": 0.0
     },
     {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 74.5,
-      "y": 45.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
+      "id": "VespeneGeyser",
       "source": "Objects",
       "object_type": "ObjectUnit",
       "x": 73.5,
-      "y": 47.5,
+      "y": 10.5,
       "z": 0.0
     },
     {
@@ -1442,311 +1041,7 @@
       "source": "Objects",
       "object_type": "ObjectUnit",
       "x": 77.5,
-      "y": 38.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 75.5,
-      "y": 47.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 11.5,
-      "y": 48.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 9.5,
-      "y": 47.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 8.5,
-      "y": 45.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 8.5,
-      "y": 43.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 8.5,
-      "y": 41.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 10.5,
-      "y": 38.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 12.5,
-      "y": 38.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 14.5,
-      "y": 38.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 11.5,
-      "y": 46.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 10.5,
-      "y": 40.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 54.5,
-      "y": 43.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 56.5,
-      "y": 44.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 56.5,
-      "y": 46.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 57.5,
-      "y": 49.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 55.5,
-      "y": 50.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 55.5,
-      "y": 52.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 53.5,
-      "y": 52.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 50.5,
-      "y": 53.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 54.5,
-      "y": 45.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 57.5,
-      "y": 51.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 21.5,
-      "y": 68.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 19.5,
-      "y": 69.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 17.5,
-      "y": 68.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 15.5,
-      "y": 67.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 15.5,
-      "y": 65.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 14.5,
-      "y": 63.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 14.5,
-      "y": 61.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 16.5,
-      "y": 58.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 23.5,
-      "y": 69.5,
-      "z": 0.0
-    },
-    {
-      "id": "VespeneGeyser",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 16.5,
-      "y": 61.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 45.5,
-      "y": 69.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 45.5,
-      "y": 71.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 43.5,
-      "y": 72.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 41.5,
-      "y": 73.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 39.5,
-      "y": 72.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 37.5,
-      "y": 71.5,
-      "z": 0.0
-    },
-    {
-      "id": "MineralField",
-      "source": "Objects",
-      "object_type": "ObjectUnit",
-      "x": 37.5,
-      "y": 69.5,
+      "y": 17.5,
       "z": 0.0
     },
     {
@@ -1754,23 +1049,399 @@
       "source": "Objects",
       "object_type": "ObjectUnit",
       "x": 36.5,
-      "y": 67.5,
+      "y": 24.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 36.5,
+      "y": 22.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 38.5,
+      "y": 21.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 40.5,
+      "y": 20.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 42.5,
+      "y": 20.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 44.5,
+      "y": 20.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 45.5,
+      "y": 22.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 47.5,
+      "y": 23.5,
       "z": 0.0
     },
     {
       "id": "VespeneGeyser",
       "source": "Objects",
       "object_type": "ObjectUnit",
+      "x": 38.5,
+      "y": 23.5,
+      "z": 0.0
+    },
+    {
+      "id": "VespeneGeyser",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 43.5,
+      "y": 22.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 63.5,
+      "y": 30.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 66.5,
+      "y": 30.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 67.5,
+      "y": 32.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 69.5,
+      "y": 33.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 68.5,
+      "y": 35.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 69.5,
+      "y": 37.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 67.5,
+      "y": 37.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 67.5,
+      "y": 39.5,
+      "z": 0.0
+    },
+    {
+      "id": "VespeneGeyser",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 60.5,
+      "y": 30.5,
+      "z": 0.0
+    },
+    {
+      "id": "VespeneGeyser",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 69.5,
+      "y": 39.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 20.5,
+      "y": 54.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 18.5,
+      "y": 54.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 17.5,
+      "y": 52.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 16.5,
+      "y": 50.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 16.5,
+      "y": 48.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 16.5,
+      "y": 46.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 18.5,
+      "y": 45.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 20.5,
+      "y": 44.5,
+      "z": 0.0
+    },
+    {
+      "id": "VespeneGeyser",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 19.5,
+      "y": 52.5,
+      "z": 0.0
+    },
+    {
+      "id": "VespeneGeyser",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 18.5,
+      "y": 47.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 48.5,
+      "y": 61.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 47.5,
+      "y": 63.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
       "x": 45.5,
+      "y": 64.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 43.5,
+      "y": 65.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 41.5,
+      "y": 64.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 39.5,
+      "y": 63.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 39.5,
+      "y": 61.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 38.5,
+      "y": 59.5,
+      "z": 0.0
+    },
+    {
+      "id": "VespeneGeyser",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 47.5,
+      "y": 65.5,
+      "z": 0.0
+    },
+    {
+      "id": "VespeneGeyser",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 41.5,
+      "y": 62.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 15.5,
+      "y": 76.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 13.5,
+      "y": 77.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 11.5,
+      "y": 76.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 9.5,
+      "y": 75.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 9.5,
       "y": 73.5,
       "z": 0.0
     },
     {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 8.5,
+      "y": 71.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 8.5,
+      "y": 69.5,
+      "z": 0.0
+    },
+    {
+      "id": "MineralField",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 10.5,
+      "y": 66.5,
+      "z": 0.0
+    },
+    {
       "id": "VespeneGeyser",
       "source": "Objects",
       "object_type": "ObjectUnit",
-      "x": 39.5,
-      "y": 70.5,
+      "x": 17.5,
+      "y": 77.5,
+      "z": 0.0
+    },
+    {
+      "id": "VespeneGeyser",
+      "source": "Objects",
+      "object_type": "ObjectUnit",
+      "x": 10.5,
+      "y": 69.5,
       "z": 0.0
     }
   ],

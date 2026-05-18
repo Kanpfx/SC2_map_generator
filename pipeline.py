@@ -5,7 +5,8 @@ from pathlib import Path
 from typing import Dict
 
 from minimap_generator import generate_poisson_image
-from object_apply import add_resource_objects_in_place
+from objects.melee_setup import ensure_two_player_melee_setup
+from objects.object_apply import add_resource_objects_in_place
 from sc2map_pack import pack_sc2map, unpack_sc2map
 from terrain.cliff_apply import apply_half_grid_in_place
 from terrain.ramp_apply import add_basic_connectivity_ramps_in_place
@@ -68,8 +69,10 @@ def generate_map(output_dir: str | Path = OUTPUT_DIR) -> Dict[str, object]:
     output_map = _unique_path(output_dir / f"map_{stamp}.SC2Map")
 
     unpack_sc2map(TEMPLATE68_SC2MAP, unpack_dir)
+    melee_summary = ensure_two_player_melee_setup(unpack_dir)
     # Apply terrain first, then connect platforms, then place starts/resources on the final footprint.
     summary = apply_half_grid_in_place(unpack_dir, cliff_json_path, verbose=True)
+    summary.update(melee_summary)
     ramp_summary = add_basic_connectivity_ramps_in_place(unpack_dir, verbose=True)
     summary.update(ramp_summary)
     object_summary = add_resource_objects_in_place(unpack_dir, verbose=True)

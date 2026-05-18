@@ -18,10 +18,11 @@
 - `pipeline.py`：地图生成主流程编排。
 - `terrain/`：cliff/ramp/高度与通行写入逻辑，含 `template.SC2Map`。
 - `minimap_generator.py`：生成 half-grid cliff JSON。
-- `object_apply.py`：出生点与资源放置。
+- `objects/object_apply.py`：出生点与资源放置。
+- `objects/melee_setup.py`：2 人 melee 玩家槽位与出生点绑定相关设置。
 - `sc2map_pack.py`：SC2Map 解包与打包。
 - `analyzer/`：地图解析子模块（读取 MPQ、解析网格、导出图像与 JSON）。
-- `地图修改逻辑.md`：地形写入规则与经验说明。
+- `docs/地图修改逻辑.md`：地形写入规则与经验说明。
 
 ## 创建流程（--generate）
 
@@ -49,13 +50,6 @@ conda run -n sc2_map python main.py --generate
 
 ```powershell
 conda run -n sc2_map python main.py --analyze <地图路径>
-```
-
-也可用 `-m` 方式从上级目录运行：
-
-```powershell
-conda run -n sc2_map python -m SC2_map_generator.main --generate
-conda run -n sc2_map python -m SC2_map_generator.main --analyze <地图路径>
 ```
 
 ## 关键约定

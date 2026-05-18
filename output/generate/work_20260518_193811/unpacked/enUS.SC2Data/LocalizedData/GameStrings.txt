@@ -3,4 +3,5 @@ DocInfo/DescShort=Any
 DocInfo/Name=Just Another StarCraft II Map
 MapInfo/Player00/Name=Neutral
 MapInfo/Player01/Name=Player 1
-MapInfo/Player02/Name=Hostile
+MapInfo/Player02/Name=Player 2
+MapInfo/Player03/Name=Hostile
